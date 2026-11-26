@@ -6,7 +6,7 @@
 %global appid com.vysp3r.ProtonPlus
 
 Name:           protonplus
-Version:        0.6.8
+Version:        0.6.9
 Release:        1%{?dist}
 %define debug_package %{nil}
 Summary:        A modern compatibility tools manager
